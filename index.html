@@ -69,7 +69,12 @@
     }
     .teacher-card:hover .teacher-cutout {
       transform: translateY(-6px) scale(1.03);
-    }
+     #gallery [onclick*="openGalleryModal"],
+  #gallery [onclick*="exportGalleryJson"],
+  #gallery [onclick*="deleteGalleryItem"],
+  #gallery .gallery-edit-controls {
+    display: none !important;
+  }
   </style>
 </head>
 <body class="bg-slate-50 dark:bg-slate-950 text-spBlack dark:text-slate-100 font-sans antialiased transition-colors duration-200">
