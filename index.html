@@ -1,0 +1,1141 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Science Point — Know &amp; grow with science…..</title>
+  <meta name="description" content="৬ষ্ঠ থেকে দ্বাদশ শ্রেণি পর্যন্ত ব্যাচভিত্তিক শিক্ষা সহায়ক প্রতিষ্ঠান — দনিয়া বাজার, ঢাকা। BY TOMAL AHMED SIR।" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://sciencepoint-kgs.github.io/" />
+  <meta property="og:title" content="Science Point — Know &amp; grow with science….." />
+  <meta property="og:description" content="৬ষ্ঠ–১২শ শ্রেণির ব্যাচ, অভিজ্ঞ শিক্ষক, AC Classrooms ও Auto SMS — দনিয়া বাজার, ঢাকা।" />
+  <meta property="og:image" content="https://sciencepoint-kgs.github.io/og-banner.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Science Point — Know &amp; grow with science….." />
+  <meta name="twitter:description" content="৬ষ্ঠ–১২শ শ্রেণির ব্যাচ, অভিজ্ঞ শিক্ষক, AC Classrooms ও Auto SMS — দনিয়া বাজার, ঢাকা।" />
+  <meta name="twitter:image" content="https://sciencepoint-kgs.github.io/og-banner.png" />
+  <link rel="icon" type="image/png" href="./logo square.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            spBlack: '#111827',
+            spRed: '#C8102E',
+            spNavy: '#0D2B52',
+            spPurple: '#4A154B',
+            spGreen: '#0F4C2E',
+          },
+          fontFamily: {
+            sans: ['"Hind Siliguri"', 'Inter', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+  <script>
+    (function () {
+      try {
+        if (localStorage.getItem('sp_theme') === 'dark') {
+          document.documentElement.classList.add('dark');
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+    .hero-grid {
+      background-image:
+        linear-gradient(to right, rgba(13, 43, 82, 0.05) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(13, 43, 82, 0.05) 1px, transparent 1px);
+      background-size: 32px 32px;
+    }
+    html.dark .hero-grid {
+      background-image:
+        linear-gradient(to right, rgba(148, 163, 184, 0.08) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(148, 163, 184, 0.08) 1px, transparent 1px);
+    }
+    .teacher-cutout {
+      filter: drop-shadow(0 14px 20px rgba(13, 43, 82, 0.18));
+      transition: transform 0.3s ease;
+    }
+    html.dark .teacher-cutout {
+      filter: drop-shadow(0 14px 24px rgba(0, 0, 0, 0.55));
+    }
+    .teacher-card:hover .teacher-cutout {
+      transform: translateY(-6px) scale(1.03);
+    }
+  </style>
+</head>
+<body class="bg-slate-50 dark:bg-slate-950 text-spBlack dark:text-slate-100 font-sans antialiased transition-colors duration-200">
+
+  <!-- Navbar -->
+  <header class="sticky top-0 z-40 bg-white/95 dark:bg-slate-900/95 backdrop-blur border-b border-slate-200 dark:border-slate-800 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-3">
+      <a href="#home" class="flex items-center gap-2 shrink-0">
+        <div class="rounded-lg px-1.5 py-0.5 dark:bg-white/95 transition">
+          <img src="./logo rectangular.png" alt="Science Point Logo" class="h-9 sm:h-10 w-auto object-contain"
+            onerror="this.parentElement.style.display='none'; document.getElementById('nav-logo-fallback').classList.remove('hidden');" />
+        </div>
+        <div id="nav-logo-fallback" class="hidden flex items-center gap-2">
+          <span class="font-extrabold text-xl tracking-tight text-spBlack dark:text-white">SCIENCE <span class="text-spRed">POINT</span></span>
+        </div>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-6 text-sm font-semibold text-slate-700 dark:text-slate-300">
+        <a href="#home" class="hover:text-spRed dark:hover:text-rose-400 transition" data-i18n="nav_home">হোম</a>
+        <a href="#batches" class="hover:text-spRed dark:hover:text-rose-400 transition" data-i18n="nav_batches">ব্যাচসমূহ</a>
+        <a href="#teachers" class="hover:text-spRed dark:hover:text-rose-400 transition" data-i18n="nav_teachers">শিক্ষকবৃন্দ</a>
+        <a href="#gallery" class="hover:text-spRed dark:hover:text-rose-400 transition" data-i18n="nav_gallery">ফটো গ্যালারি</a>
+        <a href="#notices" class="hover:text-spRed dark:hover:text-rose-400 transition" data-i18n="nav_notices">নোটিশবোর্ড</a>
+        <a href="#facilities" class="hover:text-spRed dark:hover:text-rose-400 transition" data-i18n="nav_facilities">সুবিধাসমূহ</a>
+        <a href="#contact" class="hover:text-spRed dark:hover:text-rose-400 transition" data-i18n="nav_contact">যোগাযোগ</a>
+      </nav>
+
+      <div class="flex items-center gap-2">
+        <button id="themeToggle" type="button" aria-label="Toggle dark mode" title="Light / Dark Mode"
+          class="px-2.5 py-1.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-800 dark:text-amber-300 text-xs font-bold hover:bg-slate-100 dark:hover:bg-slate-700 transition flex items-center gap-1">
+          <span id="themeIcon">🌙</span>
+          <span id="themeLabel" class="hidden sm:inline">Dark</span>
+        </button>
+        <button id="langToggle" type="button" class="px-2.5 py-1.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-800 dark:text-slate-200 text-xs font-bold hover:bg-slate-100 dark:hover:bg-slate-700 transition">EN</button>
+        <button id="openSheetModalBtn" type="button" class="px-3 py-1.5 rounded-lg bg-spNavy dark:bg-sky-700 text-white text-xs font-semibold hover:opacity-90 transition flex items-center gap-1.5">
+          <span>⚙️</span>
+          <span class="hidden sm:inline" data-i18n="nav_sheet">Sheet Config</span>
+        </button>
+        <button id="mobileMenuBtn" type="button" class="lg:hidden p-2 rounded-lg border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200" aria-label="Menu">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+    <div id="mobileMenu" class="hidden lg:hidden bg-white dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800 px-4 py-3 space-y-2 text-sm font-semibold text-slate-700 dark:text-slate-200">
+      <a href="#home" class="block py-1 hover:text-spRed dark:hover:text-rose-400" data-i18n="nav_home">হোম</a>
+      <a href="#batches" class="block py-1 hover:text-spRed dark:hover:text-rose-400" data-i18n="nav_batches">ব্যাচসমূহ</a>
+      <a href="#teachers" class="block py-1 hover:text-spRed dark:hover:text-rose-400" data-i18n="nav_teachers">শিক্ষকবৃন্দ</a>
+      <a href="#gallery" class="block py-1 hover:text-spRed dark:hover:text-rose-400" data-i18n="nav_gallery">ফটো গ্যালারি</a>
+      <a href="#notices" class="block py-1 hover:text-spRed dark:hover:text-rose-400" data-i18n="nav_notices">নোটিশবোর্ড</a>
+      <a href="#facilities" class="block py-1 hover:text-spRed dark:hover:text-rose-400" data-i18n="nav_facilities">সুবিধাসমূহ</a>
+      <a href="#contact" class="block py-1 hover:text-spRed dark:hover:text-rose-400" data-i18n="nav_contact">যোগাযোগ</a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero-grid relative overflow-hidden bg-gradient-to-br from-white via-slate-50 to-slate-100 dark:from-slate-950 dark:via-slate-900 dark:to-slate-950 border-b border-slate-200 dark:border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 lg:py-20 grid lg:grid-cols-12 gap-10 items-center">
+      <div class="lg:col-span-7 space-y-6">
+        <div class="inline-flex flex-wrap items-center gap-2">
+          <span class="px-3 py-1 rounded-full bg-spRed text-white text-xs font-bold tracking-wide">BY TOMAL AHMED SIR</span>
+          <span class="px-3 py-1 rounded-full bg-spNavy/10 dark:bg-sky-400/15 text-spNavy dark:text-sky-300 text-xs font-semibold" data-i18n="hero_loc_pill">দনিয়া বাজার, ঢাকা</span>
+        </div>
+
+        <h1 class="text-3xl sm:text-5xl font-extrabold leading-tight text-spBlack dark:text-white">
+          SCIENCE <span class="text-spRed dark:text-rose-500">POINT</span>
+          <span class="block text-lg sm:text-2xl font-medium text-slate-600 dark:text-slate-300 mt-2 italic">Know &amp; grow with science…..</span>
+        </h1>
+
+        <p class="text-base sm:text-lg text-slate-600 dark:text-slate-300 max-w-2xl" data-i18n="hero_desc">
+          ৬ষ্ঠ থেকে দ্বাদশ শ্রেণি পর্যন্ত একটি আধুনিক, ব্যাচভিত্তিক শিক্ষা সহায়ক প্রতিষ্ঠান। অভিজ্ঞ শিক্ষকমণ্ডলীর তত্ত্বাবধানে ধারণাভিত্তিক পাঠদান, অধ্যায়ভিত্তিক লেকচার শিট ও নিয়মিত পরীক্ষার মাধ্যমে সেরা প্রস্তুতি।
+        </p>
+
+        <!-- Exact Brand Subject Badges -->
+        <div class="flex flex-wrap gap-2.5">
+          <span class="px-4 py-1.5 rounded bg-spNavy dark:bg-sky-800 text-white font-bold text-xs tracking-wider shadow-sm">PHYSICS</span>
+          <span class="px-4 py-1.5 rounded bg-spPurple dark:bg-fuchsia-900 text-white font-bold text-xs tracking-wider shadow-sm">CHEMISTRY</span>
+          <span class="px-4 py-1.5 rounded bg-spGreen dark:bg-emerald-800 text-white font-bold text-xs tracking-wider shadow-sm">MATH</span>
+        </div>
+
+        <!-- Separate Batch Highlights -->
+        <div class="flex flex-wrap gap-2 pt-1 text-xs sm:text-sm font-semibold">
+          <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-spNavy dark:text-sky-300 shadow-sm">
+            ✓ <span data-i18n="hero_chip_1">এ. কে. স্কুল ও ব্রাইট স্কুলের জন্য আলাদা ব্যাচ</span>
+          </span>
+          <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-spRed dark:text-rose-400 shadow-sm">
+            ✓ <span data-i18n="hero_chip_2">ছেলে ও মেয়েদের জন্য পৃথক ব্যাচ</span>
+          </span>
+        </div>
+
+        <div class="flex flex-wrap gap-3 pt-2">
+          <a href="#batches" class="px-5 py-3 rounded-xl bg-spRed text-white font-bold text-sm hover:bg-red-700 transition shadow-md" data-i18n="cta_batches">ব্যাচসমূহ দেখুন</a>
+          <a href="#notices" class="px-5 py-3 rounded-xl bg-spNavy dark:bg-sky-700 text-white font-bold text-sm hover:opacity-90 transition shadow-md" data-i18n="cta_notices">নোটিশবোর্ড</a>
+          <a href="#contact" class="px-5 py-3 rounded-xl bg-white dark:bg-slate-900 border-2 border-spNavy dark:border-sky-500 text-spNavy dark:text-sky-300 font-bold text-sm hover:bg-slate-50 dark:hover:bg-slate-800 transition" data-i18n="cta_admission">ভর্তির অনুসন্ধান</a>
+        </div>
+      </div>
+
+      <!-- Hero Right Card -->
+      <div class="lg:col-span-5">
+        <div class="relative rounded-3xl overflow-hidden bg-gradient-to-br from-spNavy via-[#0a2140] to-spBlack dark:from-slate-900 dark:via-slate-900 dark:to-black text-white p-6 sm:p-8 shadow-2xl border border-white/10 dark:border-slate-700">
+          <div class="absolute -top-10 -right-10 w-40 h-40 rounded-full bg-spRed/30 blur-2xl"></div>
+          <div class="relative space-y-5">
+            <div class="bg-white rounded-2xl p-4 flex items-center justify-center shadow-inner">
+              <img src="./logo square.png" alt="Science Point" class="h-32 w-auto object-contain"
+                onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');" />
+              <div class="hidden text-center py-6">
+                <div class="text-2xl font-extrabold text-spBlack">SCIENCE <span class="text-spRed">POINT</span></div>
+                <div class="text-xs text-slate-500 mt-1">Know &amp; grow with science…..</div>
+              </div>
+            </div>
+            <div class="grid grid-cols-2 gap-3 text-center">
+              <div class="rounded-xl bg-white/10 dark:bg-slate-800/80 backdrop-blur p-3">
+                <div class="text-2xl font-extrabold text-white">৫+</div>
+                <div class="text-xs text-slate-200" data-i18n="stat_teachers">অভিজ্ঞ শিক্ষক</div>
+              </div>
+              <div class="rounded-xl bg-white/10 dark:bg-slate-800/80 backdrop-blur p-3 flex flex-col items-center justify-center">
+                <div class="text-base sm:text-lg font-extrabold text-white whitespace-nowrap">AC Classrooms</div>
+                <div class="text-xs text-slate-200 mt-0.5" data-i18n="stat_ac">ও CCTV নিরাপত্তা</div>
+              </div>
+              <div class="rounded-xl bg-white/10 dark:bg-slate-800/80 backdrop-blur p-3">
+                <div class="text-xl font-extrabold text-white whitespace-nowrap">Auto SMS</div>
+                <div class="text-xs text-slate-200 mt-0.5" data-i18n="stat_sms">উপস্থিতি ও ফলাফল</div>
+              </div>
+              <div class="rounded-xl bg-white/10 dark:bg-slate-800/80 backdrop-blur p-3">
+                <div class="text-2xl font-extrabold text-white">৬–১২</div>
+                <div class="text-xs text-slate-200" data-i18n="stat_classes">শ্রেণির ব্যাচসমূহ</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Promotional Video Section -->
+  <section id="video" class="py-14 bg-white dark:bg-slate-900 border-b border-slate-200 dark:border-slate-800">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-8">
+        <span class="px-3 py-1 rounded-full bg-spRed/10 dark:bg-rose-500/15 text-spRed dark:text-rose-400 text-xs font-bold uppercase tracking-wider" data-i18n="video_badge">প্রমোশনাল ভিডিও</span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-spBlack dark:text-white mt-2" data-i18n="video_title">এক নজরে সাইন্স পয়েন্ট</h2>
+        <p class="text-slate-600 dark:text-slate-400 text-sm sm:text-base mt-1" data-i18n="video_sub">আমাদের ক্লাসরুম, শিক্ষকমণ্ডলী, ঠিকানা ও সুবিধাসমূহ জানুন ভিডিওতে</p>
+      </div>
+      <div class="rounded-2xl overflow-hidden shadow-xl border border-slate-200 dark:border-slate-700 bg-spBlack">
+        <div id="videoContainer" class="aspect-video w-full flex items-center justify-center relative bg-spBlack"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Dynamic Notice Board -->
+  <section id="notices" class="py-14 bg-slate-50 dark:bg-slate-950 border-b border-slate-200 dark:border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+        <div>
+          <div class="flex items-center gap-2">
+            <span class="px-3 py-1 rounded-full bg-spNavy/10 dark:bg-sky-400/15 text-spNavy dark:text-sky-300 text-xs font-bold" data-i18n="notice_badge">লাইভ নোটিশবোর্ড</span>
+            <span id="syncStatusPill" class="px-2.5 py-0.5 rounded-full bg-amber-100 dark:bg-amber-950 text-amber-800 dark:text-amber-300 text-[11px] font-bold">Demo Data</span>
+          </div>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-spBlack dark:text-white mt-2" data-i18n="notice_title">সাম্প্রতিক নোটিশ ও ঘোষণা</h2>
+        </div>
+        <div class="flex flex-wrap items-center gap-2">
+          <input id="noticeSearch" type="text" placeholder="নোটিশ খুঁজুন..." class="px-3.5 py-2 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-900 dark:text-slate-100 text-sm focus:outline-none focus:ring-2 focus:ring-spNavy/30" />
+          <button id="refreshSheetBtn" type="button" class="px-3.5 py-2 rounded-xl bg-spNavy dark:bg-sky-700 text-white text-xs font-bold hover:opacity-90 transition">↻ Refresh</button>
+        </div>
+      </div>
+
+      <div id="noticeFilters" class="flex flex-wrap gap-2 mb-6">
+        <button data-cat="all" type="button" class="notice-filter-btn px-3.5 py-1.5 rounded-lg text-xs font-bold bg-spRed text-white">সব</button>
+        <button data-cat="পরীক্ষা" type="button" class="notice-filter-btn px-3.5 py-1.5 rounded-lg text-xs font-bold bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800">পরীক্ষা</button>
+        <button data-cat="ক্লাস" type="button" class="notice-filter-btn px-3.5 py-1.5 rounded-lg text-xs font-bold bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800">ক্লাস</button>
+        <button data-cat="ভর্তি" type="button" class="notice-filter-btn px-3.5 py-1.5 rounded-lg text-xs font-bold bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800">ভর্তি</button>
+        <button data-cat="ছুটি" type="button" class="notice-filter-btn px-3.5 py-1.5 rounded-lg text-xs font-bold bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800">ছুটি</button>
+      </div>
+
+      <div id="noticeGrid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+    </div>
+  </section>
+
+  <!-- Running Batches (3 Categories, Categorized Stacked Cards) -->
+  <section id="batches" class="py-14 bg-white dark:bg-slate-900 border-b border-slate-200 dark:border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-8">
+        <span class="px-3 py-1 rounded-full bg-spGreen/10 dark:bg-emerald-500/15 text-spGreen dark:text-emerald-300 text-xs font-bold" data-i18n="batch_badge">একাডেমিক প্রোগ্রাম</span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-spBlack dark:text-white mt-2" data-i18n="batch_title">চলমান ব্যাচসমূহ</h2>
+        <p class="text-slate-600 dark:text-slate-400 text-sm mt-1" data-i18n="batch_sub">শ্রেণি ও বিভাগ অনুযায়ী আপনার পছন্দের ব্যাচটি বেছে নিন</p>
+      </div>
+
+      <div id="batchFilters" class="flex flex-wrap justify-center gap-2 mb-10">
+        <button data-level="all" type="button" class="batch-filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-spNavy dark:bg-sky-700 text-white">সব ব্যাচ</button>
+        <button data-level="junior" type="button" class="batch-filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700">জুনিয়র (৬ষ্ঠ–৮ম শ্রেণি)</button>
+        <button data-level="ssc" type="button" class="batch-filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700">SSC (৯ম–১০ম)</button>
+        <button data-level="hsc" type="button" class="batch-filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700">HSC (একাদশ–দ্বাদশ শ্রেণি)</button>
+      </div>
+
+      <div id="batchSections" class="space-y-10"></div>
+    </div>
+  </section>
+
+  <!-- Teachers Portfolio -->
+  <section id="teachers" class="py-14 bg-slate-50 dark:bg-slate-950 border-b border-slate-200 dark:border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-10">
+        <span class="px-3 py-1 rounded-full bg-spPurple/10 dark:bg-fuchsia-500/15 text-spPurple dark:text-fuchsia-300 text-xs font-bold" data-i18n="teacher_badge">আমাদের শিক্ষকমণ্ডলী</span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-spBlack dark:text-white mt-2" data-i18n="teacher_title">অভিজ্ঞ ৫ জন শিক্ষকের পোর্টফোলিও</h2>
+        <p class="text-slate-600 dark:text-slate-400 text-sm mt-1" data-i18n="teacher_sub">যেকোনো শিক্ষকের কার্ডে ক্লিক করে বিস্তারিত তথ্য দেখুন</p>
+      </div>
+
+      <div id="teacherGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+    </div>
+  </section>
+
+  <!-- Photo Gallery Section -->
+  <section id="gallery" class="py-14 bg-white dark:bg-slate-900 border-b border-slate-200 dark:border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+        <div>
+          <span class="px-3 py-1 rounded-full bg-spRed/10 dark:bg-rose-500/15 text-spRed dark:text-rose-400 text-xs font-bold" data-i18n="gallery_badge">স্মৃতি ও সাফল্য</span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-spBlack dark:text-white mt-2" data-i18n="gallery_title">ফটো গ্যালারি</h2>
+          <p class="text-slate-600 dark:text-slate-400 text-sm mt-1" data-i18n="gallery_sub">গুরুত্বপূর্ণ স্মৃতি, স্মরণীয় মুহূর্ত ও শিক্ষার্থীদের সাফল্যের ছবিসমূহ</p>
+        </div>
+        <div class="flex flex-wrap gap-2">
+          <button id="openAddPhotoBtn" type="button" class="px-4 py-2 rounded-xl bg-spNavy dark:bg-sky-700 text-white text-xs font-bold hover:opacity-90 transition">+ ছবি যুক্ত করুন</button>
+          <button id="exportGalleryBtn" type="button" class="px-3.5 py-2 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-800 dark:text-slate-200 text-xs font-bold hover:bg-slate-200 dark:hover:bg-slate-700 transition">JSON এক্সপোর্ট</button>
+        </div>
+      </div>
+
+      <div id="galleryFilters" class="flex flex-wrap gap-2 mb-6">
+        <button data-gcat="all" type="button" class="gallery-filter-btn px-3.5 py-1.5 rounded-lg text-xs font-bold bg-spRed text-white">সব</button>
+        <button data-gcat="সাফল্য" type="button" class="gallery-filter-btn px-3.5 py-1.5 rounded-lg text-xs font-bold bg-white dark:bg-slate-950 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800">সাফল্য</button>
+        <button data-gcat="স্মৃতি ও মুহূর্ত" type="button" class="gallery-filter-btn px-3.5 py-1.5 rounded-lg text-xs font-bold bg-white dark:bg-slate-950 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800">স্মৃতি ও মুহূর্ত</button>
+        <button data-gcat="ইভেন্ট" type="button" class="gallery-filter-btn px-3.5 py-1.5 rounded-lg text-xs font-bold bg-white dark:bg-slate-950 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800">ইভেন্ট</button>
+      </div>
+
+      <div id="galleryGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+    </div>
+  </section>
+
+  <!-- Facilities -->
+  <section id="facilities" class="py-14 bg-slate-50 dark:bg-slate-950 border-b border-slate-200 dark:border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-10">
+        <span class="px-3 py-1 rounded-full bg-spRed/10 dark:bg-rose-500/15 text-spRed dark:text-rose-400 text-xs font-bold" data-i18n="fac_badge">কেন সাইন্স পয়েন্ট সেরা</span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-spBlack dark:text-white mt-2" data-i18n="fac_title">আমাদের সুবিধাসমূহ</h2>
+      </div>
+      <div id="facilitiesGrid" class="grid sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4"></div>
+    </div>
+  </section>
+
+  <!-- Contact, Inquiry Form & Google Map Card -->
+  <section id="contact" class="py-14 bg-white dark:bg-slate-900">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-10">
+        <span class="px-3 py-1 rounded-full bg-spNavy/10 dark:bg-sky-400/15 text-spNavy dark:text-sky-300 text-xs font-bold" data-i18n="contact_badge">ভর্তি ও যোগাযোগ</span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-spBlack dark:text-white mt-2" data-i18n="contact_title">ভর্তির অনুসন্ধান ও ঠিকানা</h2>
+      </div>
+
+      <div class="grid lg:grid-cols-12 gap-8 items-start">
+        <!-- Admission Inquiry Form -->
+        <div class="lg:col-span-6 bg-slate-50 dark:bg-slate-950 rounded-3xl p-6 sm:p-8 shadow-sm border border-slate-200 dark:border-slate-800">
+          <h3 class="text-xl font-bold text-spNavy dark:text-sky-300 mb-4" data-i18n="form_title">ভর্তির তথ্য জানুন</h3>
+          <form id="inquiryForm" class="space-y-4">
+            <div class="grid sm:grid-cols-2 gap-4">
+              <div>
+                <label class="block text-xs font-bold text-slate-700 dark:text-slate-300 mb-1">শিক্ষার্থীর নাম *</label>
+                <input id="fName" required type="text" placeholder="যেমন: তানভীর আহমেদ" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-900 dark:text-slate-100 text-sm focus:ring-2 focus:ring-spNavy/30 focus:outline-none" />
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-slate-700 dark:text-slate-300 mb-1">মোবাইল নম্বর *</label>
+                <input id="fPhone" required type="tel" placeholder="01XXXXXXXXX" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-900 dark:text-slate-100 text-sm focus:ring-2 focus:ring-spNavy/30 focus:outline-none" />
+              </div>
+            </div>
+            <div class="grid sm:grid-cols-2 gap-4">
+              <div>
+                <label class="block text-xs font-bold text-slate-700 dark:text-slate-300 mb-1">শ্রেণি / বিভাগ</label>
+                <input id="fClass" type="text" placeholder="যেমন: SSC বিজ্ঞান / ৯ম" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-900 dark:text-slate-100 text-sm focus:ring-2 focus:ring-spNavy/30 focus:outline-none" />
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-slate-700 dark:text-slate-300 mb-1">স্কুল / কলেজ</label>
+                <input id="fSchool" type="text" placeholder="যেমন: এ. কে. স্কুল" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-900 dark:text-slate-100 text-sm focus:ring-2 focus:ring-spNavy/30 focus:outline-none" />
+              </div>
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-700 dark:text-slate-300 mb-1">আগ্রহী ব্যাচ</label>
+              <input id="fBatch" type="text" placeholder="ব্যাচ কার্ড থেকে সিলেক্ট করুন বা লিখুন" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-900 dark:text-slate-100 text-sm focus:ring-2 focus:ring-spNavy/30 focus:outline-none" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-700 dark:text-slate-300 mb-1">বার্তা (ঐচ্ছিক)</label>
+              <textarea id="fMsg" rows="3" placeholder="কোনো প্রশ্ন থাকলে লিখুন..." class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-900 dark:text-slate-100 text-sm focus:ring-2 focus:ring-spNavy/30 focus:outline-none"></textarea>
+            </div>
+            <div class="flex flex-wrap gap-3 pt-1">
+              <button type="submit" class="flex-1 px-5 py-3 rounded-xl bg-spGreen dark:bg-emerald-700 text-white font-bold text-sm hover:opacity-90 transition shadow">
+                WhatsApp-এ পাঠান
+              </button>
+              <button type="button" id="copyInquiryBtn" class="px-5 py-3 rounded-xl bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-700 text-slate-800 dark:text-slate-200 font-bold text-sm hover:bg-slate-100 dark:hover:bg-slate-800 transition">
+                তথ্য কপি করুন
+              </button>
+            </div>
+            <p id="formFeedback" class="text-xs font-semibold text-spGreen dark:text-emerald-400 hidden"></p>
+          </form>
+        </div>
+
+        <!-- Google Map Card + Contacts -->
+        <div class="lg:col-span-6 space-y-6">
+          <div class="bg-white dark:bg-slate-950 rounded-3xl overflow-hidden shadow-sm border border-slate-200 dark:border-slate-800">
+            <div class="aspect-[16/9] w-full bg-slate-100 dark:bg-slate-900">
+              <iframe id="mapIframe" title="Science Point Location Map"
+                src="https://maps.google.com/maps?q=Science+Point,+Dania+Bazaar,+Dhaka&t=&z=17&ie=UTF8&iwloc=&output=embed"
+                class="w-full h-full border-0 dark:invert dark:hue-rotate-180 dark:contrast-90" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+            <div class="p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+              <div>
+                <h4 class="font-bold text-spBlack dark:text-white text-base">📍 Science Point, দনিয়া বাজার, ঢাকা</h4>
+                <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 mt-0.5">দনিয়া বাজার মোড়, অমি শপের পেছনে, কনসেপ্ট স্কুলের পাশের বিল্ডিং</p>
+              </div>
+              <a id="mapLinkBtn" href="https://maps.app.goo.gl/kDgwugBz8CAnTVup8?g_st=ac" target="_blank" rel="noopener"
+                class="shrink-0 px-4 py-2.5 rounded-xl bg-spRed text-white text-xs font-bold hover:bg-red-700 transition text-center">
+                Google Maps-এ ডিরেকশন
+              </a>
+            </div>
+          </div>
+
+          <div class="bg-slate-50 dark:bg-slate-950 rounded-3xl p-6 shadow-sm border border-slate-200 dark:border-slate-800 space-y-3 text-sm">
+            <div class="flex items-center justify-between gap-2 border-b border-slate-200 dark:border-slate-800 pb-2">
+              <span class="font-semibold text-slate-600 dark:text-slate-400">📞 Call:</span>
+              <a id="callPhoneLink" href="tel:+8801581300040" class="font-bold text-spNavy dark:text-sky-300 hover:text-spRed">+88 01581 3000 40</a>
+            </div>
+            <div class="flex items-center justify-between gap-2 border-b border-slate-200 dark:border-slate-800 pb-2">
+              <span class="font-semibold text-slate-600 dark:text-slate-400">💬 WhatsApp Business:</span>
+              <a id="waPhoneLink" href="https://wa.me/8801917791937" target="_blank" rel="noopener" class="font-bold text-spGreen dark:text-emerald-400 hover:underline">+880 191 77 919 37</a>
+            </div>
+            <div class="flex items-center justify-between gap-2 border-b border-slate-200 dark:border-slate-800 pb-2">
+              <span class="font-semibold text-slate-600 dark:text-slate-400">🏢 Office (অফিস চলাকালীন):</span>
+              <a href="tel:+8801577775151" class="font-bold text-spBlack dark:text-slate-200">+880 1577 775 151</a>
+            </div>
+            <div class="flex items-center justify-between gap-2 border-b border-slate-200 dark:border-slate-800 pb-2">
+              <span class="font-semibold text-slate-600 dark:text-slate-400">✉️ Email:</span>
+              <a href="mailto:sciencepoint.kgs@gmail.com" class="font-bold text-spNavy dark:text-sky-300 hover:underline">sciencepoint.kgs@gmail.com</a>
+            </div>
+            <div class="flex flex-wrap gap-2 pt-2">
+              <a id="fbLink" href="https://www.facebook.com/share/1CjkUqKsrJ/" target="_blank" rel="noopener" class="px-3.5 py-2 rounded-xl bg-blue-600 text-white text-xs font-bold hover:opacity-90">Facebook</a>
+              <a id="igLink" href="https://www.instagram.com/sciencepoint.kgs?gwpx=MXY0Nm5ybW1hcGRxOA==" target="_blank" rel="noopener" class="px-3.5 py-2 rounded-xl bg-pink-600 text-white text-xs font-bold hover:opacity-90">Instagram</a>
+              <a id="ytLink" href="https://youtube.com/@sciencepoint-kgs?si=TIAaXRdYEyZUYM14" target="_blank" rel="noopener" class="px-3.5 py-2 rounded-xl bg-red-600 text-white text-xs font-bold hover:opacity-90">YouTube</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-spBlack dark:bg-black text-slate-300 py-10 border-t border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-6">
+      <div class="flex items-center gap-4">
+        <div class="bg-white rounded-xl p-2 shrink-0">
+          <img src="./logo square.png" alt="Science Point" class="h-12 w-12 object-contain" onerror="this.style.display='none';" />
+        </div>
+        <div>
+          <div class="font-extrabold text-white text-lg">SCIENCE <span class="text-spRed">POINT</span></div>
+          <div class="text-xs text-slate-400">Know &amp; grow with science….. | BY TOMAL AHMED SIR</div>
+          <div class="text-xs text-slate-400 mt-0.5">Associate Unit: CLASS ZERO by Tomal Ahmed (College ICT)</div>
+        </div>
+      </div>
+      <div class="text-center md:text-right text-xs text-slate-400">
+        <div>© <span id="year"></span> Science Point, Dania Bazaar, Dhaka.</div>
+        <div class="mt-1">Handle: @sciencepoint.kgs | YouTube: @sciencepoint-kgs</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Teacher Detail Modal -->
+  <div id="teacherModal" class="hidden fixed inset-0 z-50 bg-black/60 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white dark:bg-slate-900 text-slate-900 dark:text-slate-100 rounded-3xl max-w-lg w-full p-6 relative shadow-2xl border border-slate-200 dark:border-slate-800">
+      <button id="closeTeacherModal" type="button" class="absolute top-4 right-4 w-8 h-8 rounded-full bg-slate-100 dark:bg-slate-800 font-bold hover:bg-slate-200 dark:hover:bg-slate-700">✕</button>
+      <div id="teacherModalBody"></div>
+    </div>
+  </div>
+
+  <!-- Notice Detail Modal -->
+  <div id="noticeModal" class="hidden fixed inset-0 z-50 bg-black/60 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white dark:bg-slate-900 text-slate-900 dark:text-slate-100 rounded-3xl max-w-lg w-full p-6 relative shadow-2xl border border-slate-200 dark:border-slate-800">
+      <button id="closeNoticeModal" type="button" class="absolute top-4 right-4 w-8 h-8 rounded-full bg-slate-100 dark:bg-slate-800 font-bold hover:bg-slate-200 dark:hover:bg-slate-700">✕</button>
+      <div id="noticeModalBody"></div>
+    </div>
+  </div>
+
+  <!-- Gallery Lightbox Modal -->
+  <div id="galleryModal" class="hidden fixed inset-0 z-50 bg-black/80 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white dark:bg-slate-900 text-slate-900 dark:text-slate-100 rounded-3xl max-w-3xl w-full overflow-hidden relative shadow-2xl border border-slate-200 dark:border-slate-800">
+      <button id="closeGalleryModal" type="button" class="absolute top-4 right-4 z-10 w-9 h-9 rounded-full bg-black/70 text-white font-bold hover:bg-black">✕</button>
+      <div id="galleryModalBody"></div>
+    </div>
+  </div>
+
+  <!-- Add Photo Modal -->
+  <div id="addPhotoModal" class="hidden fixed inset-0 z-50 bg-black/60 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white dark:bg-slate-900 text-slate-900 dark:text-slate-100 rounded-3xl max-w-lg w-full p-6 relative shadow-2xl border border-slate-200 dark:border-slate-800">
+      <button id="closeAddPhotoModal" type="button" class="absolute top-4 right-4 w-8 h-8 rounded-full bg-slate-100 dark:bg-slate-800 font-bold hover:bg-slate-200 dark:hover:bg-slate-700">✕</button>
+      <h3 class="text-xl font-extrabold text-spNavy dark:text-sky-300">গ্যালারিতে নতুন ছবি যুক্ত করুন</h3>
+      <p class="text-xs text-slate-600 dark:text-slate-400 mt-1">ছবির লিংক দিতে পারেন অথবা লোকাল ছবি ফাইল সিলেক্ট করতে পারেন (ব্রাউজারে সেভ হবে)।</p>
+      <form id="addPhotoForm" class="space-y-3 mt-4 text-xs">
+        <div>
+          <label class="font-bold text-slate-700 dark:text-slate-300">শিরোনাম *</label>
+          <input id="gTitle" required type="text" placeholder="যেমন: SSC GPA-5 সংবর্ধনা" class="mt-1 w-full px-3 py-2 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-950" />
+        </div>
+        <div class="grid grid-cols-2 gap-3">
+          <div>
+            <label class="font-bold text-slate-700 dark:text-slate-300">ক্যাটাগরি</label>
+            <select id="gCat" class="mt-1 w-full px-3 py-2 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-950">
+              <option value="সাফল্য">সাফল্য</option>
+              <option value="স্মৃতি ও মুহূর্ত">স্মৃতি ও মুহূর্ত</option>
+              <option value="ইভেন্ট">ইভেন্ট</option>
+            </select>
+          </div>
+          <div>
+            <label class="font-bold text-slate-700 dark:text-slate-300">তারিখ</label>
+            <input id="gDate" type="date" class="mt-1 w-full px-3 py-2 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-950" />
+          </div>
+        </div>
+        <div>
+          <label class="font-bold text-slate-700 dark:text-slate-300">ছবির URL বা ফাইল পাথ</label>
+          <input id="gUrl" type="text" placeholder="./gallery-1.jpg অথবা https://..." class="mt-1 w-full px-3 py-2 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-950" />
+        </div>
+        <div>
+          <label class="font-bold text-slate-700 dark:text-slate-300">অথবা ডিভাইস থেকে ছবি আপলোড</label>
+          <input id="gFile" type="file" accept="image/*" class="mt-1 w-full text-xs" />
+        </div>
+        <div>
+          <label class="font-bold text-slate-700 dark:text-slate-300">সংক্ষিপ্ত বিবরণ</label>
+          <textarea id="gCaption" rows="2" placeholder="স্মৃতি বা সাফল্যের বিস্তারিত..." class="mt-1 w-full px-3 py-2 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-950"></textarea>
+        </div>
+        <button type="submit" class="w-full py-2.5 rounded-xl bg-spRed text-white font-bold hover:bg-red-700 transition">গ্যালারিতে যুক্ত করুন</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Google Sheet Config Modal -->
+  <div id="sheetModal" class="hidden fixed inset-0 z-50 bg-black/60 backdrop-blur-sm flex items-center justify-center p-4 overflow-y-auto">
+    <div class="bg-white dark:bg-slate-900 text-slate-900 dark:text-slate-100 rounded-3xl max-w-2xl w-full p-6 sm:p-8 relative shadow-2xl my-8 border border-slate-200 dark:border-slate-800">
+      <button id="closeSheetModal" type="button" class="absolute top-4 right-4 w-8 h-8 rounded-full bg-slate-100 dark:bg-slate-800 font-bold hover:bg-slate-200 dark:hover:bg-slate-700">✕</button>
+      <h3 class="text-xl font-extrabold text-spNavy dark:text-sky-300">Google Sheets লাইভ সিঙ্ক সেটিংস</h3>
+      <p class="text-xs text-slate-600 dark:text-slate-400 mt-1">
+        আপনার Google Sheet Publish to Web করে প্রতিটি ট্যাবের CSV লিংক নিচে বসান। লিংক না থাকলেও ডেমো ডেটা ও লোকাল গ্যালারি দিয়ে ওয়েবসাইট চালু থাকবে।
+      </p>
+
+      <div class="space-y-3 mt-5 text-xs">
+        <div>
+          <label class="font-bold text-slate-700 dark:text-slate-300">Notices CSV URL</label>
+          <input id="cfgNotices" type="url" placeholder="https://docs.google.com/...output=csv" class="mt-1 w-full px-3 py-2 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-950" />
+        </div>
+        <div>
+          <label class="font-bold text-slate-700 dark:text-slate-300">Teachers CSV URL</label>
+          <input id="cfgTeachers" type="url" placeholder="https://docs.google.com/...output=csv" class="mt-1 w-full px-3 py-2 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-950" />
+        </div>
+        <div>
+          <label class="font-bold text-slate-700 dark:text-slate-300">Gallery CSV URL</label>
+          <input id="cfgGallery" type="url" placeholder="https://docs.google.com/...output=csv" class="mt-1 w-full px-3 py-2 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-950" />
+        </div>
+        <div>
+          <label class="font-bold text-slate-700 dark:text-slate-300">Settings CSV URL (video_url, map_link, map_embed_url ইত্যাদি)</label>
+          <input id="cfgSettings" type="url" placeholder="https://docs.google.com/...output=csv" class="mt-1 w-full px-3 py-2 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-950" />
+        </div>
+      </div>
+
+      <div class="mt-5 p-3 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 text-[11px] text-slate-700 dark:text-slate-300 space-y-1">
+        <div class="font-bold text-spNavy dark:text-sky-300">কলাম হেডার টেমপ্লেট:</div>
+        <div><b>notices:</b> id, title, category, date, pinned, description</div>
+        <div><b>teachers:</b> id, name, sp_role, current_role, prev_role, experience, subjects, photo_url</div>
+        <div><b>gallery:</b> id, title, category, date, image_url, caption</div>
+        <div><b>settings:</b> key, value</div>
+      </div>
+
+      <div class="flex flex-wrap gap-3 mt-5">
+        <button id="saveSheetCfgBtn" type="button" class="px-5 py-2.5 rounded-xl bg-spNavy dark:bg-sky-700 text-white text-xs font-bold hover:opacity-90">সেভ ও সিঙ্ক করুন</button>
+        <button id="resetSheetCfgBtn" type="button" class="px-5 py-2.5 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 text-xs font-bold hover:bg-slate-200 dark:hover:bg-slate-700">ডেমো ডেটায় ফিরুন</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const DEFAULT_SETTINGS = {
+      video_url: './promo.mp4',
+      video_poster: './video-poster.jpg',
+      map_embed_url: 'https://maps.google.com/maps?q=Science+Point,+Dania+Bazaar,+Dhaka&t=&z=17&ie=UTF8&iwloc=&output=embed',
+      map_link: 'https://maps.app.goo.gl/kDgwugBz8CAnTVup8?g_st=ac',
+      whatsapp_business: '8801917791937',
+      call_phone: '+88 01581 3000 40',
+      facebook_url: 'https://www.facebook.com/share/1CjkUqKsrJ/',
+      instagram_url: 'https://www.instagram.com/sciencepoint.kgs?gwpx=MXY0Nm5ybW1hcGRxOA==',
+      youtube_url: 'https://youtube.com/@sciencepoint-kgs?si=TIAaXRdYEyZUYM14',
+    };
+
+    const DEFAULT_NOTICES = [
+      { id: '1', title: 'নতুন শিক্ষাবর্ষে ভর্তি চলছে (৬ষ্ঠ–১২শ শ্রেণি)', category: 'ভর্তি', date: '2026-12-25', pinned: 'true', description: 'এ. কে. স্কুল ও ব্রাইট স্কুলের শিক্ষার্থীদের জন্য আলাদা ব্যাচ এবং ছেলে ও মেয়েদের জন্য পৃথক ব্যাচে ভর্তি চলছে।' },
+      { id: '2', title: 'SSC বিজ্ঞান বিভাগের মডেল টেস্ট শুরু', category: 'পরীক্ষা', date: '2026-12-20', pinned: 'false', description: 'পদার্থবিজ্ঞান, রসায়ন, গণিত ও উচ্চতর গণিতের মডেল টেস্টের রুটিন অফিসে পাওয়া যাবে।' },
+      { id: '3', title: 'HSC নতুন ব্যাচ ও মডেল টেস্ট', category: 'ক্লাস', date: '2026-12-18', pinned: 'false', description: 'একাদশ-দ্বাদশ শ্রেণির পদার্থবিজ্ঞান, উচ্চতর গণিত, আইসিটি ও ইংরেজি ব্যাচে ভর্তি চলছে।' },
+    ];
+
+    const BATCH_SECTIONS = [
+      {
+        key: 'junior',
+        heading: 'জুনিয়র (৬ষ্ঠ–৮ম শ্রেণি)',
+        accent: 'border-spGreen dark:border-emerald-500',
+        items: [
+          { group_label: 'জুনিয়র', title: 'গণিত ব্যাচ', badge_color: 'bg-spGreen dark:bg-emerald-800 text-white', status: 'ভর্তি চলছে' },
+          { group_label: 'জুনিয়র', title: 'বিজ্ঞান ব্যাচ', badge_color: 'bg-spNavy dark:bg-sky-800 text-white', status: 'ভর্তি চলছে' },
+          { group_label: 'জুনিয়র', title: 'ইংরেজি ব্যাচ', badge_color: 'bg-spBlack dark:bg-slate-700 text-white', status: 'ভর্তি চলছে' },
+          { group_label: 'জুনিয়র', title: '৮ম শ্রেণির স্পেশাল বৃত্তি ব্যাচ', badge_color: 'bg-spRed text-white', status: 'আসন সীমিত' },
+        ],
+      },
+      {
+        key: 'ssc',
+        heading: 'SSC (৯ম–১০ম)',
+        accent: 'border-spNavy dark:border-sky-500',
+        items: [
+          { group_label: '☞ বিজ্ঞান বিভাগ', title: 'পদার্থবিজ্ঞান ও রসায়ন ব্যাচ', badge_color: 'bg-spPurple dark:bg-fuchsia-900 text-white', status: 'ভর্তি চলছে' },
+          { group_label: '☞ বিজ্ঞান বিভাগ', title: 'গণিত ও উচ্চতর গণিত ব্যাচ', badge_color: 'bg-spGreen dark:bg-emerald-800 text-white', status: 'ভর্তি চলছে' },
+          { group_label: '☞ বাণিজ্য ও মানবিক বিভাগ', title: 'গণিত ব্যাচ', badge_color: 'bg-spGreen dark:bg-emerald-800 text-white', status: 'ভর্তি চলছে' },
+          { group_label: '☞ বাণিজ্য ও মানবিক বিভাগ', title: 'বিজ্ঞান ব্যাচ', badge_color: 'bg-spNavy dark:bg-sky-800 text-white', status: 'ভর্তি চলছে' },
+          { group_label: '☞ সকল বিভাগ', title: 'ইংরেজি ব্যাচ', badge_color: 'bg-spBlack dark:bg-slate-700 text-white', status: 'ভর্তি চলছে' },
+          { group_label: '☞ SSC পরীক্ষার্থী', title: 'স্পেশাল ব্যাচ/কোর্স', badge_color: 'bg-spRed text-white', status: 'ভর্তি চলছে' },
+          { group_label: '☞ SSC পরীক্ষার্থী', title: 'মডেল টেস্ট', badge_color: 'bg-spNavy dark:bg-sky-800 text-white', status: 'ভর্তি চলছে' },
+        ],
+      },
+      {
+        key: 'hsc',
+        heading: 'HSC (একাদশ–দ্বাদশ শ্রেণি)',
+        accent: 'border-spRed dark:border-rose-500',
+        items: [
+          { group_label: 'HSC', title: 'পদার্থবিজ্ঞান ব্যাচ', badge_color: 'bg-spNavy dark:bg-sky-800 text-white', status: 'ভর্তি চলছে' },
+          { group_label: 'HSC', title: 'উচ্চতর গণিত ব্যাচ', badge_color: 'bg-spGreen dark:bg-emerald-800 text-white', status: 'ভর্তি চলছে' },
+          { group_label: 'HSC', title: 'আইসিটি ব্যাচ', badge_color: 'bg-spPurple dark:bg-fuchsia-900 text-white', status: 'ভর্তি চলছে' },
+          { group_label: 'HSC', title: 'ইংরেজি ব্যাচ', badge_color: 'bg-spBlack dark:bg-slate-700 text-white', status: 'ভর্তি চলছে' },
+          { group_label: 'HSC পরীক্ষার্থী', title: 'HSC পরীক্ষার্থীদের স্পেশাল ব্যাচ/কোর্স', badge_color: 'bg-spRed text-white', status: 'ভর্তি চলছে' },
+          { group_label: 'HSC পরীক্ষার্থী', title: 'মডেল টেস্ট', badge_color: 'bg-spNavy dark:bg-sky-800 text-white', status: 'ভর্তি চলছে' },
+        ],
+      },
+    ];
+
+    const DEFAULT_TEACHERS = [
+      {
+        id: '1',
+        name: 'Tomal Ahmed Sir',
+        sp_role: 'Founder, Director & Lecturer',
+        current_role: 'Assistant Teacher & Lecturer, A. K. School & College, Dania, Dhaka',
+        prev_role: 'Ex-Lecturer, Bright School & College',
+        experience: '10+ Years Experience',
+        subjects: 'SSC: Physics, Chemistry, Math | HSC: Physics, ICT',
+        photo_url: './tomal.png',
+        initials: 'TA',
+      },
+      {
+        id: '2',
+        name: 'Elias Sir',
+        sp_role: 'Co-Director & Lecturer',
+        current_role: 'Assistant Teacher, A. K. School & College, Dania, Dhaka',
+        prev_role: 'Ex-Assistant Teacher, Bright School & College',
+        experience: '10+ Years Experience',
+        subjects: 'Class 6-8: Math, Science | SSC: Math, Higher Math | HSC: Higher Math',
+        photo_url: './elias.png',
+        initials: 'ES',
+      },
+      {
+        id: '3',
+        name: 'Mamun Miazi Sir',
+        sp_role: 'Co-Director & Lecturer',
+        current_role: 'Senior Teacher, PNP Shaheed Faruque Md. Iqbal High School; Founder, English Point',
+        prev_role: '',
+        experience: '15+ Years Experience',
+        subjects: 'Class 8–12: English',
+        photo_url: './mamun.png',
+        initials: 'MM',
+      },
+      {
+        id: '4',
+        name: 'Jahid Sir',
+        sp_role: 'Asst. Director & Lecturer',
+        current_role: 'Senior Teacher, Protiva School, Alambagh, Jurain, Dhaka',
+        prev_role: '',
+        experience: '8+ Years Experience',
+        subjects: 'Class 6–8: Math, Science | SSC: Math, Science, Chemistry',
+        photo_url: './jahid.png',
+        initials: 'JS',
+      },
+      {
+        id: '5',
+        name: 'Shah Jamal Sir',
+        sp_role: 'Advisor & Lecturer',
+        current_role: 'Officer General, Sonali Bank PLC, Nimtoli, Keraniganj, Dhaka',
+        prev_role: 'Ex-Lecturer, Bright School & College, Donia, Dhaka',
+        experience: '10+ Years Experience',
+        subjects: 'HSC: Physics, Higher Math',
+        photo_url: './jamal.png',
+        initials: 'SJ',
+      },
+    ];
+
+    const DEFAULT_GALLERY = [
+      { id: 'g1', title: 'SSC সাফল্য ও সংবর্ধনা', category: 'সাফল্য', date: '2026-08-15', image_url: './gallery-1.jpg', caption: 'বিজ্ঞান ও অন্যান্য বিভাগে কৃতিত্বপূর্ণ ফলাফল অর্জনকারী শিক্ষার্থীদের সম্মাননা।' },
+      { id: 'g2', title: 'ক্লাসরুম ও স্মরণীয় মুহূর্ত', category: 'স্মৃতি ও মুহূর্ত', date: '2026-10-10', image_url: './gallery-2.jpg', caption: 'শিক্ষক ও শিক্ষার্থীদের সাথে বিশেষ পাঠদান ও গ্রুপ সেশন।' },
+      { id: 'g3', title: 'মডেল টেস্ট ও ওরিয়েন্টেশন', category: 'ইভেন্ট', date: '2026-11-22', image_url: './gallery-3.jpg', caption: 'নতুন ব্যাচের ওরিয়েন্টেশন ও প্রস্তুতিমূলক আলোচনা।' },
+    ];
+
+    const FACILITIES = [
+      { icon: '❄️', title: 'AC Classrooms' },
+      { icon: '🖥️', title: 'মাল্টিমিডিয়া ক্লাস' },
+      { icon: '📹', title: 'CCTV নিরাপত্তা' },
+      { icon: '💻', title: 'নিজস্ব সফটওয়্যার' },
+      { icon: '🪪', title: 'RFID আইডি কার্ড' },
+      { icon: '👨‍👩‍👧', title: 'স্টুডেন্ট ও প্যারেন্ট অ্যাকাউন্ট' },
+      { icon: '📩', title: 'Auto SMS আপডেট' },
+      { icon: '📄', title: 'লেকচার ও সাজেশন শিট' },
+      { icon: '🔁', title: 'রিভিশন ও এক্সট্রা ক্লাস' },
+      { icon: '📝', title: 'সাপ্তাহিক ও মডেল টেস্ট' },
+      { icon: '💧', title: 'বিশুদ্ধ খাবার পানি' },
+      { icon: '🕌', title: 'নামাজের ব্যবস্থা' },
+    ];
+
+    const I18N = {
+      en: {
+        nav_home: 'Home', nav_batches: 'Batches', nav_teachers: 'Teachers', nav_gallery: 'Gallery', nav_notices: 'Notices', nav_facilities: 'Facilities', nav_contact: 'Contact',
+        nav_sheet: 'Sheet Config', hero_loc_pill: 'Dania Bazaar, Dhaka',
+        hero_desc: 'A modern batch-based co-educational academic institute for Classes 6–12 with concept-driven teaching and regular assessments.',
+        hero_chip_1: 'Separate batches for A. K. School & Bright School',
+        hero_chip_2: 'Separate batches for boys & girls',
+        cta_batches: 'Explore Batches', cta_notices: 'Notice Board', cta_admission: 'Admission Inquiry',
+        stat_teachers: 'Experienced Teachers', stat_ac: '& CCTV Security', stat_sms: 'Attendance & Marks', stat_classes: 'Class Batches',
+        video_badge: 'Promotional Video', video_title: 'Science Point at a Glance', video_sub: 'Explore our classrooms, teachers, location, and facilities',
+        notice_badge: 'Live Notice Board', notice_title: 'Latest Notices & Announcements',
+        batch_badge: 'Academic Programs', batch_title: 'Running Batches', batch_sub: 'Choose your batch by class and group',
+        teacher_badge: 'Faculty', teacher_title: '5 Teachers Portfolio', teacher_sub: 'Click any teacher card to view full details',
+        gallery_badge: 'Memories & Achievements', gallery_title: 'Photo Gallery', gallery_sub: 'Memorable moments and student success stories',
+        fac_badge: 'Why Science Point', fac_title: 'Facilities & Features',
+        contact_badge: 'Admissions & Contact', contact_title: 'Inquiry & Location', form_title: 'Admission Inquiry',
+      },
+    };
+
+    const BN_BACKUP = {};
+    document.querySelectorAll('[data-i18n]').forEach((el) => {
+      BN_BACKUP[el.dataset.i18n] = el.textContent;
+    });
+
+    const savedGallery = JSON.parse(localStorage.getItem('sp_gallery_items') || 'null');
+
+    let state = {
+      settings: { ...DEFAULT_SETTINGS },
+      notices: [...DEFAULT_NOTICES],
+      teachers: [...DEFAULT_TEACHERS],
+      gallery: Array.isArray(savedGallery) && savedGallery.length ? savedGallery : [...DEFAULT_GALLERY],
+      noticeCat: 'all',
+      noticeQuery: '',
+      batchLevel: 'all',
+      galleryCat: 'all',
+      lang: 'bn',
+    };
+
+    function syncThemeButton() {
+      const isDark = document.documentElement.classList.contains('dark');
+      document.getElementById('themeIcon').textContent = isDark ? '☀️' : '🌙';
+      document.getElementById('themeLabel').textContent = isDark ? 'Light' : 'Dark';
+    }
+
+    function toggleTheme() {
+      const isDark = document.documentElement.classList.toggle('dark');
+      try { localStorage.setItem('sp_theme', isDark ? 'dark' : 'light'); } catch (e) {}
+      syncThemeButton();
+    }
+
+    function saveGalleryLocal() {
+      localStorage.setItem('sp_gallery_items', JSON.stringify(state.gallery));
+    }
+
+    function applyLanguage() {
+      document.documentElement.lang = state.lang;
+      document.getElementById('langToggle').textContent = state.lang === 'bn' ? 'EN' : 'বাংলা';
+      document.querySelectorAll('[data-i18n]').forEach((el) => {
+        const key = el.dataset.i18n;
+        el.textContent = state.lang === 'en' && I18N.en[key] ? I18N.en[key] : (BN_BACKUP[key] || el.textContent);
+      });
+    }
+
+    function renderVideo() {
+      const url = (state.settings.video_url || './promo.mp4').trim();
+      const poster = (state.settings.video_poster || './video-poster.jpg').trim();
+      const box = document.getElementById('videoContainer');
+      const ytMatch = url.match(/(?:youtube\.com\/(?:watch\?v=|embed\/|shorts\/)|youtu\.be\/)([\w-]{11})/);
+      if (ytMatch) {
+        box.innerHTML = `<iframe class="w-full h-full" src="https://www.youtube.com/embed/${ytMatch[1]}" title="Science Point Video" allowfullscreen></iframe>`;
+      } else if (url.includes('drive.google.com')) {
+        const idMatch = url.match(/\/d\/([\w-]+)/);
+        const embedUrl = idMatch ? `https://drive.google.com/file/d/${idMatch[1]}/preview` : url;
+        box.innerHTML = `<iframe class="w-full h-full" src="${embedUrl}" allow="autoplay"></iframe>`;
+      } else {
+        box.innerHTML = `
+          <video controls preload="metadata" poster="${poster}" playsinline class="w-full h-full object-contain bg-black" onerror="this.parentElement.innerHTML='<div class=\\'p-8 text-center text-white space-y-3\\'><div class=\\'text-lg font-bold\\'>প্রমোশনাল ভিডিও প্রস্তুত হচ্ছে</div><p class=\\'text-xs text-slate-300\\'>লোকাল ফোল্ডারে <b>promo.mp4</b> রাখুন অথবা Sheet Config থেকে YouTube লিংক দিন।</p><a href=\\'${state.settings.youtube_url}\\' target=\\'_blank\\' rel=\\'noopener\\' class=\\'inline-block px-4 py-2 rounded-xl bg-spRed text-white text-xs font-bold\\'>YouTube চ্যানেল দেখুন</a></div>'">
+            <source src="${url}" type="video/mp4" />
+          </video>`;
+      }
+    }
+
+    function renderNotices() {
+      const grid = document.getElementById('noticeGrid');
+      const q = state.noticeQuery.toLowerCase();
+      const filtered = state.notices
+        .filter((n) => state.noticeCat === 'all' || n.category === state.noticeCat)
+        .filter((n) => !q || (n.title + ' ' + n.description).toLowerCase().includes(q))
+        .sort((a, b) => (String(b.pinned) === 'true') - (String(a.pinned) === 'true'));
+
+      if (!filtered.length) {
+        grid.innerHTML = `<div class="col-span-full text-center py-8 text-slate-500 dark:text-slate-400 text-sm">কোনো নোটিশ পাওয়া যায়নি।</div>`;
+        return;
+      }
+
+      grid.innerHTML = filtered.map((n) => `
+        <div onclick="openNotice('${n.id}')" class="cursor-pointer bg-white dark:bg-slate-900 rounded-2xl p-5 border ${String(n.pinned) === 'true' ? 'border-spRed/60 dark:border-rose-500/60 ring-1 ring-spRed/20' : 'border-slate-200 dark:border-slate-800'} shadow-sm hover:shadow-md transition flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <span class="px-2.5 py-0.5 rounded-full bg-spNavy/10 dark:bg-sky-400/15 text-spNavy dark:text-sky-300 text-[11px] font-bold">${n.category}</span>
+              ${String(n.pinned) === 'true' ? '<span class="px-2 py-0.5 rounded-full bg-spRed text-white text-[10px] font-bold">📌 জরুরি</span>' : ''}
+            </div>
+            <h3 class="font-bold text-spBlack dark:text-white text-base leading-snug">${n.title}</h3>
+            <p class="text-xs text-slate-600 dark:text-slate-400 mt-2 line-clamp-2">${n.description}</p>
+          </div>
+          <div class="mt-4 pt-3 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between text-[11px] text-slate-500 dark:text-slate-400">
+            <span>📅 ${n.date}</span>
+            <span class="font-bold text-spRed dark:text-rose-400">বিস্তারিত →</span>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function renderBatches() {
+      const container = document.getElementById('batchSections');
+      const sections = BATCH_SECTIONS.filter((sec) => state.batchLevel === 'all' || sec.key === state.batchLevel);
+
+      container.innerHTML = sections.map((sec) => `
+        <div class="bg-slate-50 dark:bg-slate-950 rounded-3xl p-6 sm:p-7 border border-slate-200 dark:border-slate-800 border-l-4 ${sec.accent}">
+          <h3 class="text-xl font-extrabold text-spNavy dark:text-sky-300 mb-5">${sec.heading}</h3>
+          <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
+            ${sec.items.map((item) => `
+              <div class="bg-white dark:bg-slate-900 rounded-2xl p-4 border border-slate-200 dark:border-slate-800 shadow-sm flex flex-col justify-between gap-3">
+                <div>
+                  <div class="flex items-center justify-between gap-2 mb-2">
+                    <span class="px-2.5 py-0.5 rounded text-[11px] font-bold ${item.badge_color}">${item.group_label}</span>
+                    <span class="px-2 py-0.5 rounded-full text-[10px] font-bold ${item.status.includes('সীমিত') ? 'bg-amber-100 dark:bg-amber-950 text-amber-800 dark:text-amber-300' : 'bg-emerald-100 dark:bg-emerald-950 text-emerald-800 dark:text-emerald-300'}">${item.status}</span>
+                  </div>
+                  <h4 class="font-bold text-spBlack dark:text-white text-base">${item.title}</h4>
+                </div>
+                <button type="button" onclick="selectBatch('${(sec.heading + ' — ' + item.title).replace(/'/g, "\\'")}')" class="w-full py-2 rounded-xl bg-spNavy dark:bg-sky-700 text-white text-xs font-bold hover:bg-spRed dark:hover:bg-rose-600 transition">
+                  ভর্তির অনুসন্ধান
+                </button>
+              </div>
+            `).join('')}
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function renderTeachers() {
+      const grid = document.getElementById('teacherGrid');
+      grid.innerHTML = state.teachers.map((t) => `
+        <div onclick="openTeacher('${t.id}')" class="teacher-card cursor-pointer bg-white dark:bg-slate-900 rounded-3xl overflow-hidden border border-slate-200 dark:border-slate-800 shadow-sm hover:shadow-lg transition flex flex-col">
+          <div class="relative h-60 bg-gradient-to-b from-slate-100 via-slate-50 to-spNavy/10 dark:from-slate-800 dark:via-slate-900 dark:to-sky-950/50 flex items-end justify-center overflow-hidden pt-4">
+            <img src="${t.photo_url}" alt="${t.name}" class="teacher-cutout h-full w-auto object-contain"
+              onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');" />
+            <div class="hidden mb-10 w-24 h-24 rounded-full bg-spNavy dark:bg-sky-700 text-white font-extrabold text-3xl flex items-center justify-center shadow-lg">${t.initials || t.name.slice(0, 2)}</div>
+          </div>
+          <div class="p-5 flex-1 flex flex-col justify-between space-y-3">
+            <div class="space-y-1.5">
+              <h3 class="font-extrabold text-lg text-spNavy dark:text-sky-300">${t.name}</h3>
+              <p class="text-xs font-bold text-spRed dark:text-rose-400">${t.sp_role}</p>
+              <p class="text-xs font-semibold text-spGreen dark:text-emerald-400">${t.current_role}</p>
+              ${t.prev_role ? `<p class="text-xs text-spBlack dark:text-slate-200">${t.prev_role}</p>` : ''}
+              <div class="pt-1">
+                <span class="inline-block px-2.5 py-1 rounded-lg bg-amber-100 dark:bg-amber-950/80 text-amber-900 dark:text-amber-200 border border-amber-300 dark:border-amber-700/70 text-[11px] font-extrabold">
+                  ★ ${t.experience}
+                </span>
+              </div>
+            </div>
+            <div class="pt-3 border-t border-slate-100 dark:border-slate-800 text-xs font-semibold text-slate-700 dark:text-slate-300">${t.subjects}</div>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function renderGallery() {
+      const grid = document.getElementById('galleryGrid');
+      const items = state.gallery.filter((g) => state.galleryCat === 'all' || g.category === state.galleryCat);
+
+      if (!items.length) {
+        grid.innerHTML = `<div class="col-span-full text-center py-8 text-slate-500 dark:text-slate-400 text-sm">এই ক্যাটাগরিতে কোনো ছবি নেই।</div>`;
+        return;
+      }
+
+      grid.innerHTML = items.map((g) => `
+        <div class="group bg-slate-50 dark:bg-slate-950 rounded-2xl overflow-hidden border border-slate-200 dark:border-slate-800 shadow-sm hover:shadow-md transition flex flex-col">
+          <div onclick="openGallery('${g.id}')" class="cursor-pointer aspect-[16/10] bg-slate-200 dark:bg-slate-900 relative overflow-hidden flex items-center justify-center">
+            <img src="${g.image_url}" alt="${g.title}" class="w-full h-full object-cover group-hover:scale-105 transition duration-300"
+              onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');" />
+            <div class="hidden p-4 text-center text-slate-500 dark:text-slate-400 text-xs">
+              <div class="text-2xl mb-1">🖼️</div>
+              <div class="font-bold">ছবি যুক্ত করুন</div>
+              <div class="text-[11px] mt-0.5">${g.image_url}</div>
+            </div>
+          </div>
+          <div class="p-4 flex-1 flex flex-col justify-between gap-2">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-1">
+                <span class="px-2 py-0.5 rounded-full bg-spNavy/10 dark:bg-sky-400/15 text-spNavy dark:text-sky-300 text-[10px] font-bold">${g.category || 'স্মৃতি'}</span>
+                <span class="text-[11px] text-slate-500 dark:text-slate-400">${g.date || ''}</span>
+              </div>
+              <h3 class="font-bold text-spBlack dark:text-white text-sm">${g.title}</h3>
+              ${g.caption ? `<p class="text-xs text-slate-600 dark:text-slate-400 mt-1 line-clamp-2">${g.caption}</p>` : ''}
+            </div>
+            <div class="flex items-center justify-between pt-2 border-t border-slate-200/70 dark:border-slate-800 text-[11px]">
+              <button type="button" onclick="openGallery('${g.id}')" class="font-bold text-spNavy dark:text-sky-300 hover:underline">বড় করে দেখুন</button>
+              <button type="button" onclick="deleteGalleryItem('${g.id}')" class="font-bold text-spRed dark:text-rose-400 hover:underline">মুছুন</button>
+            </div>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function renderFacilities() {
+      document.getElementById('facilitiesGrid').innerHTML = FACILITIES.map((f) => `
+        <div class="rounded-2xl p-4 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 flex items-center gap-3 hover:shadow-sm transition">
+          <span class="text-2xl">${f.icon}</span>
+          <span class="font-bold text-sm text-spBlack dark:text-slate-100">${f.title}</span>
+        </div>
+      `).join('');
+    }
+
+    window.selectBatch = (label) => {
+      document.getElementById('fBatch').value = label;
+      document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
+    };
+
+    window.openNotice = (id) => {
+      const n = state.notices.find((x) => String(x.id) === String(id));
+      if (!n) return;
+      document.getElementById('noticeModalBody').innerHTML = `
+        <span class="px-2.5 py-0.5 rounded-full bg-spNavy/10 dark:bg-sky-400/15 text-spNavy dark:text-sky-300 text-xs font-bold">${n.category}</span>
+        <h3 class="text-xl font-extrabold text-spBlack dark:text-white mt-2">${n.title}</h3>
+        <div class="text-xs text-slate-500 dark:text-slate-400 mt-1">📅 ${n.date}</div>
+        <p class="text-sm text-slate-700 dark:text-slate-300 mt-4 leading-relaxed">${n.description}</p>
+      `;
+      document.getElementById('noticeModal').classList.remove('hidden');
+    };
+
+    window.openTeacher = (id) => {
+      const t = state.teachers.find((x) => String(x.id) === String(id));
+      if (!t) return;
+      document.getElementById('teacherModalBody').innerHTML = `
+        <div class="text-center space-y-2">
+          <div class="h-44 flex items-end justify-center bg-slate-50 dark:bg-slate-800 rounded-2xl mb-3 overflow-hidden">
+            <img src="${t.photo_url}" alt="${t.name}" class="h-full object-contain" onerror="this.style.display='none';" />
+          </div>
+          <h3 class="text-2xl font-extrabold text-spNavy dark:text-sky-300">${t.name}</h3>
+          <p class="text-sm font-bold text-spRed dark:text-rose-400">${t.sp_role}</p>
+          <p class="text-xs font-semibold text-spGreen dark:text-emerald-400">${t.current_role}</p>
+          ${t.prev_role ? `<p class="text-xs text-spBlack dark:text-slate-200">${t.prev_role}</p>` : ''}
+          <div class="pt-1">
+            <span class="inline-block px-3 py-1 rounded-lg bg-amber-100 dark:bg-amber-950/80 text-amber-900 dark:text-amber-200 border border-amber-300 dark:border-amber-700/70 text-xs font-extrabold">★ ${t.experience}</span>
+          </div>
+          <div class="mt-3 p-3 rounded-xl bg-slate-50 dark:bg-slate-800 text-xs font-bold text-spBlack dark:text-slate-100">${t.subjects}</div>
+        </div>
+      `;
+      document.getElementById('teacherModal').classList.remove('hidden');
+    };
+
+    window.openGallery = (id) => {
+      const g = state.gallery.find((x) => String(x.id) === String(id));
+      if (!g) return;
+      document.getElementById('galleryModalBody').innerHTML = `
+        <div class="bg-black flex items-center justify-center max-h-[70vh] overflow-hidden">
+          <img src="${g.image_url}" alt="${g.title}" class="max-h-[70vh] w-auto object-contain" />
+        </div>
+        <div class="p-5">
+          <div class="flex items-center justify-between gap-2">
+            <span class="px-2.5 py-0.5 rounded-full bg-spNavy/10 dark:bg-sky-400/15 text-spNavy dark:text-sky-300 text-xs font-bold">${g.category || 'স্মৃতি'}</span>
+            <span class="text-xs text-slate-500 dark:text-slate-400">${g.date || ''}</span>
+          </div>
+          <h3 class="text-lg font-extrabold text-spBlack dark:text-white mt-2">${g.title}</h3>
+          ${g.caption ? `<p class="text-sm text-slate-600 dark:text-slate-300 mt-1">${g.caption}</p>` : ''}
+        </div>
+      `;
+      document.getElementById('galleryModal').classList.remove('hidden');
+    };
+
+    window.deleteGalleryItem = (id) => {
+      if (!confirm('এই ছবিটি গ্যালারি থেকে মুছে ফেলবেন?')) return;
+      state.gallery = state.gallery.filter((x) => String(x.id) !== String(id));
+      saveGalleryLocal();
+      renderGallery();
+    };
+
+    function parseCSV(text) {
+      const rows = text.trim().split(/\r?\n/).map((r) => r.split(/,(?=(?:[^"]*"[^"]*")*[^"]*$)/).map((c) => c.replace(/^"|"$/g, '').trim()));
+      const headers = rows.shift();
+      return rows.map((r) => Object.fromEntries(headers.map((h, i) => [h.trim(), r[i] || ''])));
+    }
+
+    async function syncFromSheets() {
+      const cfg = JSON.parse(localStorage.getItem('sp_sheet_cfg') || '{}');
+      let synced = false;
+      try {
+        if (cfg.notices) { state.notices = parseCSV(await (await fetch(cfg.notices)).text()); synced = true; }
+        if (cfg.teachers) { state.teachers = parseCSV(await (await fetch(cfg.teachers)).text()); synced = true; }
+        if (cfg.gallery) { state.gallery = parseCSV(await (await fetch(cfg.gallery)).text()); synced = true; }
+        if (cfg.settings) {
+          const rows = parseCSV(await (await fetch(cfg.settings)).text());
+          rows.forEach((r) => { if (r.key) state.settings[r.key] = r.value; });
+          synced = true;
+        }
+      } catch (e) { console.error(e); }
+
+      const pill = document.getElementById('syncStatusPill');
+      if (synced) {
+        pill.textContent = 'Synced: ' + new Date().toLocaleTimeString('bn-BD');
+        pill.className = 'px-2.5 py-0.5 rounded-full bg-emerald-100 dark:bg-emerald-950 text-emerald-800 dark:text-emerald-300 text-[11px] font-bold';
+      }
+      renderAll();
+    }
+
+    function applySettings() {
+      if (state.settings.map_embed_url) document.getElementById('mapIframe').src = state.settings.map_embed_url;
+      if (state.settings.map_link) document.getElementById('mapLinkBtn').href = state.settings.map_link;
+      if (state.settings.facebook_url) document.getElementById('fbLink').href = state.settings.facebook_url;
+      if (state.settings.instagram_url) document.getElementById('igLink').href = state.settings.instagram_url;
+      if (state.settings.youtube_url) document.getElementById('ytLink').href = state.settings.youtube_url;
+    }
+
+    function renderAll() {
+      applyLanguage();
+      applySettings();
+      renderVideo();
+      renderNotices();
+      renderBatches();
+      renderTeachers();
+      renderGallery();
+      renderFacilities();
+    }
+
+    syncThemeButton();
+    document.getElementById('themeToggle').onclick = toggleTheme;
+    document.getElementById('year').textContent = new Date().getFullYear();
+    document.getElementById('langToggle').onclick = () => { state.lang = state.lang === 'bn' ? 'en' : 'bn'; applyLanguage(); };
+    document.getElementById('mobileMenuBtn').onclick = () => document.getElementById('mobileMenu').classList.toggle('hidden');
+    document.getElementById('closeTeacherModal').onclick = () => document.getElementById('teacherModal').classList.add('hidden');
+    document.getElementById('closeNoticeModal').onclick = () => document.getElementById('noticeModal').classList.add('hidden');
+    document.getElementById('closeGalleryModal').onclick = () => document.getElementById('galleryModal').classList.add('hidden');
+
+    document.getElementById('openAddPhotoBtn').onclick = () => {
+      document.getElementById('gDate').value = new Date().toISOString().slice(0, 10);
+      document.getElementById('addPhotoModal').classList.remove('hidden');
+    };
+    document.getElementById('closeAddPhotoModal').onclick = () => document.getElementById('addPhotoModal').classList.add('hidden');
+
+    document.getElementById('addPhotoForm').onsubmit = (e) => {
+      e.preventDefault();
+      const title = document.getElementById('gTitle').value.trim();
+      const category = document.getElementById('gCat').value;
+      const date = document.getElementById('gDate').value;
+      const caption = document.getElementById('gCaption').value.trim();
+      const urlInput = document.getElementById('gUrl').value.trim();
+      const file = document.getElementById('gFile').files[0];
+
+      const pushItem = (imgSrc) => {
+        state.gallery.unshift({
+          id: 'g_' + Date.now(),
+          title,
+          category,
+          date,
+          image_url: imgSrc || './gallery-new.jpg',
+          caption,
+        });
+        saveGalleryLocal();
+        renderGallery();
+        e.target.reset();
+        document.getElementById('addPhotoModal').classList.add('hidden');
+      };
+
+      if (file) {
+        const reader = new FileReader();
+        reader.onload = () => pushItem(reader.result);
+        reader.readAsDataURL(file);
+      } else {
+        pushItem(urlInput);
+      }
+    };
+
+    document.getElementById('exportGalleryBtn').onclick = () => {
+      const blob = new Blob([JSON.stringify(state.gallery, null, 2)], { type: 'application/json' });
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = 'science-point-gallery.json';
+      a.click();
+    };
+
+    document.getElementById('openSheetModalBtn').onclick = () => {
+      const cfg = JSON.parse(localStorage.getItem('sp_sheet_cfg') || '{}');
+      document.getElementById('cfgNotices').value = cfg.notices || '';
+      document.getElementById('cfgTeachers').value = cfg.teachers || '';
+      document.getElementById('cfgGallery').value = cfg.gallery || '';
+      document.getElementById('cfgSettings').value = cfg.settings || '';
+      document.getElementById('sheetModal').classList.remove('hidden');
+    };
+    document.getElementById('closeSheetModal').onclick = () => document.getElementById('sheetModal').classList.add('hidden');
+    document.getElementById('saveSheetCfgBtn').onclick = () => {
+      localStorage.setItem('sp_sheet_cfg', JSON.stringify({
+        notices: document.getElementById('cfgNotices').value.trim(),
+        teachers: document.getElementById('cfgTeachers').value.trim(),
+        gallery: document.getElementById('cfgGallery').value.trim(),
+        settings: document.getElementById('cfgSettings').value.trim(),
+      }));
+      document.getElementById('sheetModal').classList.add('hidden');
+      syncFromSheets();
+    };
+    document.getElementById('resetSheetCfgBtn').onclick = () => {
+      localStorage.removeItem('sp_sheet_cfg');
+      localStorage.removeItem('sp_gallery_items');
+      location.reload();
+    };
+    document.getElementById('refreshSheetBtn').onclick = syncFromSheets;
+
+    document.getElementById('noticeSearch').oninput = (e) => { state.noticeQuery = e.target.value; renderNotices(); };
+    document.querySelectorAll('.notice-filter-btn').forEach((btn) => {
+      btn.onclick = () => {
+        state.noticeCat = btn.dataset.cat;
+        document.querySelectorAll('.notice-filter-btn').forEach((b) => b.className = 'notice-filter-btn px-3.5 py-1.5 rounded-lg text-xs font-bold bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800');
+        btn.className = 'notice-filter-btn px-3.5 py-1.5 rounded-lg text-xs font-bold bg-spRed text-white';
+        renderNotices();
+      };
+    });
+    document.querySelectorAll('.batch-filter-btn').forEach((btn) => {
+      btn.onclick = () => {
+        state.batchLevel = btn.dataset.level;
+        document.querySelectorAll('.batch-filter-btn').forEach((b) => b.className = 'batch-filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700');
+        btn.className = 'batch-filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-spNavy dark:bg-sky-700 text-white';
+        renderBatches();
+      };
+    });
+    document.querySelectorAll('.gallery-filter-btn').forEach((btn) => {
+      btn.onclick = () => {
+        state.galleryCat = btn.dataset.gcat;
+        document.querySelectorAll('.gallery-filter-btn').forEach((b) => b.className = 'gallery-filter-btn px-3.5 py-1.5 rounded-lg text-xs font-bold bg-white dark:bg-slate-950 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800');
+        btn.className = 'gallery-filter-btn px-3.5 py-1.5 rounded-lg text-xs font-bold bg-spRed text-white';
+        renderGallery();
+      };
+    });
+
+    const getInquiryText = () => `আসসালামু আলাইকুম, আমি Science Point-এ ভর্তির তথ্য জানতে চাই।\nনাম: ${document.getElementById('fName').value}\nফোন: ${document.getElementById('fPhone').value}\nশ্রেণি: ${document.getElementById('fClass').value}\nস্কুল/কলেজ: ${document.getElementById('fSchool').value}\nব্যাচ: ${document.getElementById('fBatch').value}\nবার্তা: ${document.getElementById('fMsg').value}`;
+
+    document.getElementById('inquiryForm').onsubmit = (e) => {
+      e.preventDefault();
+      window.open(`https://wa.me/${state.settings.whatsapp_business}?text=${encodeURIComponent(getInquiryText())}`, '_blank');
+    };
+    document.getElementById('copyInquiryBtn').onclick = async () => {
+      await navigator.clipboard.writeText(getInquiryText());
+      const fb = document.getElementById('formFeedback');
+      fb.textContent = '✓ ভর্তির তথ্য কপি হয়েছে!';
+      fb.classList.remove('hidden');
+      setTimeout(() => fb.classList.add('hidden'), 2500);
+    };
+
+    renderAll();
+    syncFromSheets();
+  </script>
+</body>
+</html>
